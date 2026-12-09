@@ -1,4 +1,4 @@
-# Avance 1: Claudia Barahona
+# Avance 1: 
 
 **Bootcamp Agentes IA · Skillnest / Banco de Chile · Proyecto integrador Calbuco, Caso D (Reclamos)**
 
